@@ -39,14 +39,14 @@
 #include <WebCore/TextCheckerEnchant.h>
 #endif
 
-#if PLATFORM(CUTEFISH)
-#include "SpellCheckerClientCutefish.h"
+#if PLATFORM(DOT)
+#include "SpellCheckerClientDot.h"
 #endif
 
 namespace WebKit {
 using namespace WebCore;
 
-#if PLATFORM(CUTEFISH)
+#if PLATFORM(DOT)
 // Spelling is the embedder's, as the platform's spell checker answers for
 // every program.
 class EmbedderSpellChecker {
@@ -146,7 +146,7 @@ static void updateStateForAllProcessPools()
 
 bool TextChecker::isContinuousSpellCheckingAllowed()
 {
-#if PLATFORM(CUTEFISH)
+#if PLATFORM(DOT)
     return spellCheckerClient();
 #elif ENABLE(SPELLCHECK_FOR_EMBEDDER)
     return true;

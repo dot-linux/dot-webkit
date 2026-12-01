@@ -73,8 +73,8 @@ static int memfd_create(const char* name, unsigned flags)
 #define BASE_DIRECTORY "webkitgtk"
 #elif PLATFORM(WPE)
 #define BASE_DIRECTORY "wpe"
-#elif PLATFORM(CUTEFISH)
-#define BASE_DIRECTORY "cutefish-webkit"
+#elif PLATFORM(DOT)
+#define BASE_DIRECTORY "dot-webkit"
 #endif
 
 namespace WebKit {

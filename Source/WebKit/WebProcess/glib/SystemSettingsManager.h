@@ -26,7 +26,7 @@
 
 #pragma once
 
-#if PLATFORM(CUTEFISH) || PLATFORM(GTK) || PLATFORM(WPE)
+#if PLATFORM(DOT) || PLATFORM(GTK) || PLATFORM(WPE)
 #include "MessageReceiver.h"
 #include "WebProcessSupplement.h"
 #include <WebCore/SystemSettings.h>
@@ -63,4 +63,4 @@ private:
 
 } // namespace WebKit
 
-#endif // PLATFORM(CUTEFISH) || PLATFORM(GTK) || PLATFORM(WPE)
+#endif // PLATFORM(DOT) || PLATFORM(GTK) || PLATFORM(WPE)

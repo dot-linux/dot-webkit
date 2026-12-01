@@ -39,7 +39,7 @@
 
 
 /* FIXME: these are all mixes of OS, operating environment and policy choices. */
-/* PLATFORM(CUTEFISH) */
+/* PLATFORM(DOT) */
 /* PLATFORM(GTK) */
 /* PLATFORM(MAC) */
 /* PLATFORM(IOS) */
@@ -47,8 +47,8 @@
 /* PLATFORM(IOS_SIMULATOR) */
 /* PLATFORM(IOS_FAMILY_SIMULATOR) */
 /* PLATFORM(WIN) */
-#if defined(BUILDING_CUTEFISH__)
-#define WTF_PLATFORM_CUTEFISH 1
+#if defined(BUILDING_DOT__)
+#define WTF_PLATFORM_DOT 1
 #elif defined(BUILDING_GTK__)
 #define WTF_PLATFORM_GTK 1
 #elif defined(BUILDING_HAIKU__)

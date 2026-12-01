@@ -118,8 +118,8 @@
 #define BPLATFORM_PLAYSTATION 1
 #endif
 
-#if defined(BUILDING_CUTEFISH__)
-#define BPLATFORM_CUTEFISH 1
+#if defined(BUILDING_DOT__)
+#define BPLATFORM_DOT 1
 #elif defined(BUILDING_GTK__)
 #define BPLATFORM_GTK 1
 #elif defined(BUILDING_WPE__)

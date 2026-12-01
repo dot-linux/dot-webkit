@@ -27,14 +27,14 @@
 #include "DisplayVBlankMonitor.h"
 
 #include "DisplayVBlankMonitorTimer.h"
-#if PLATFORM(CUTEFISH)
-#include "DisplayVBlankMonitorCutefish.h"
+#if PLATFORM(DOT)
+#include "DisplayVBlankMonitorDot.h"
 #endif
 #include "Logging.h"
 #include <wtf/TZoneMallocInlines.h>
 #include <wtf/Vector.h>
 
-#if USE(LIBDRM) && !PLATFORM(CUTEFISH)
+#if USE(LIBDRM) && !PLATFORM(DOT)
 #include "DisplayVBlankMonitorDRM.h"
 #endif
 
@@ -64,12 +64,12 @@ std::unique_ptr<DisplayVBlankMonitor> DisplayVBlankMonitor::create(PlatformDispl
     }
 #endif
 
-#if PLATFORM(CUTEFISH)
-    if (auto monitor = DisplayVBlankMonitorCutefish::create())
+#if PLATFORM(DOT)
+    if (auto monitor = DisplayVBlankMonitorDot::create())
         return monitor;
 #endif
 
-#if USE(LIBDRM) && !PLATFORM(CUTEFISH)
+#if USE(LIBDRM) && !PLATFORM(DOT)
     if (auto monitor = DisplayVBlankMonitorDRM::create(displayID))
         return monitor;
     RELEASE_LOG_FAULT(DisplayLink, "Failed to create DRM vblank monitor, falling back to timer");

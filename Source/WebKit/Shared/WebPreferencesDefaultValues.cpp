@@ -152,7 +152,7 @@ SUPPRESS_NODELETE double defaultInactiveMediaCaptureStreamRepromptWithoutUserGes
 #if ENABLE(MEDIA_SOURCE)
 bool defaultManagedMediaSourceEnabled()
 {
-#if PLATFORM(COCOA) || PLATFORM(CUTEFISH) || PLATFORM(GTK) || PLATFORM(WPE)
+#if PLATFORM(COCOA) || PLATFORM(DOT) || PLATFORM(GTK) || PLATFORM(WPE)
     return true;
 #else
     return false;

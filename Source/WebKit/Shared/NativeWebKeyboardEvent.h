@@ -87,7 +87,7 @@ public:
     NativeWebKeyboardEvent(WPEEvent*, const String&, bool isAutoRepeat);
     NativeWebKeyboardEvent(const String&, std::optional<Vector<WebCore::CompositionUnderline>>&&, std::optional<EditingRange>&&);
 #endif
-#elif PLATFORM(CUTEFISH)
+#elif PLATFORM(DOT)
     explicit NativeWebKeyboardEvent(WebKeyboardEvent&&);
 #elif PLATFORM(PLAYSTATION)
     enum class HandledByInputMethod : bool { No, Yes };
